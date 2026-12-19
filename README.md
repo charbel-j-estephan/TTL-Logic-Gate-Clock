@@ -1,5 +1,7 @@
 # Clock Using Logic Gates
 
+> Full case study with photos and results: [TTL Logic Gate Clock on charbel-j-estephan.com](https://charbel-j-estephan.com/projects/ttl-logic-clock). Built by [Charbel J. Estephan](https://charbel-j-estephan.com).
+
 This project shows two ways to build a digital clock. The first uses discrete logic gates. The second implements the same design in Verilog. Both versions track seconds, minutes, and hours without a microcontroller or software running on a CPU.
 
 ## Table of Contents
